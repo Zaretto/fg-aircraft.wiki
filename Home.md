@@ -8,4 +8,4 @@ Aerodynamic data sources [F-15 Aerodynamic / Windtunnel data](http://www.zaretto
 
 # F-14
 
-Information about the radar (develop branch) can be found here [[F 14 Radar (develop branch)|F-14 Radar]]
+Information about the radar (develop branch) can be found here [[F-14 Radar|F-14 Radar (develop branch)]]
