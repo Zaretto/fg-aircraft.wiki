@@ -64,7 +64,7 @@ Each mode remembers its own bars and az settings. So if you switch to 1 bar in R
 ## Things that work, but has no keybindings
 Moving radar azimuth field left and right when not 120. To use this, enable it from FG joystick dialog.
 
-##Dual Control
+## Dual Control
 When connecting the pilot will no longer be able to control the radar, it is all done from the dual control RIO MP seat.
 RIO is able to control station switches.
 
